@@ -1,8 +1,35 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "",
-  "notices": [],
-  "media": [],
-  "updates": [],
+  "lastUpdated": "२८/१२/२०२६, ८:५२:२८ PM",
+  "notices": [
+    {
+      "title": "gramsabha pani foundation",
+      "date": "2026-12-28",
+      "body": "somwar",
+      "url": "",
+      "linkText": "",
+      "pinned": false,
+      "id": "17347cb3-9c00-45b4-bf16-4bb52032b4b3",
+      "published": true
+    }
+  ],
+  "media": [
+    {
+      "type": "image",
+      "title": "ayukt sambhaji",
+      "url": "assets/1798471268457-ayukt.jpeg",
+      "id": "a3325534-2ddf-4d1a-8323-af2a878fe669",
+      "published": true
+    }
+  ],
+  "updates": [
+    {
+      "title": "gavacha paripurn vikas karu",
+      "body": "gavacha vikas kara, kar bhara, jhade lava, pani bachat kara",
+      "date": "",
+      "id": "d1804f93-f238-40b9-8dc9-8e62fb5862a5",
+      "published": true
+    }
+  ],
   "documents": []
 }
