@@ -1,0 +1,104 @@
+# Pages CMS configuration for ग्रामपंचायत तल्हारी
+# Each section is stored as HTML markup in data/sections.json.
+media:
+  - name: uploads
+    label: फोटो व दस्तऐवज
+    input: assets/uploads
+    output: assets/uploads
+    categories: [image, document]
+
+content:
+  - name: site-sections
+    label: वेबसाइटचे विभाग
+    type: file
+    path: data/sections.json
+    fields:
+      - name: _note
+        label: सूचना (बदलू नका)
+        type: string
+        readonly: true
+      - name: home
+        label: "मुख्यपृष्ठ — HTML"
+        type: code
+        options:
+          format: html
+      - name: video-gallery
+        label: "व्हिडिओ गॅलरी — HTML"
+        type: code
+        options:
+          format: html
+      - name: gallery
+        label: "फोटो गॅलरी — HTML"
+        type: code
+        options:
+          format: html
+      - name: dashboard
+        label: "डॅशबोर्ड — HTML"
+        type: code
+        options:
+          format: html
+      - name: about
+        label: "ग्रामपंचायतीची माहिती — HTML"
+        type: code
+        options:
+          format: html
+      - name: location-map
+        label: "नकाशा व स्थान — HTML"
+        type: code
+        options:
+          format: html
+      - name: community-hub
+        label: "समुदाय विभाग — HTML"
+        type: code
+        options:
+          format: html
+      - name: digital-library
+        label: "डिजिटल लायब्ररी — HTML"
+        type: code
+        options:
+          format: html
+      - name: projects
+        label: "विकासकामे — HTML"
+        type: code
+        options:
+          format: html
+      - name: schemes
+        label: "शासकीय योजना — HTML"
+        type: code
+        options:
+          format: html
+      - name: notices
+        label: "सूचना व नोटिसा — HTML"
+        type: code
+        options:
+          format: html
+      - name: infrastructure
+        label: "पायाभूत सुविधा — HTML"
+        type: code
+        options:
+          format: html
+      - name: finance
+        label: "अर्थकारण व निधी — HTML"
+        type: code
+        options:
+          format: html
+      - name: rti-4-1-b
+        label: "माहिती अधिकार — HTML"
+        type: code
+        options:
+          format: html
+      - name: services
+        label: "नागरिक सेवा — HTML"
+        type: code
+        options:
+          format: html
+      - name: environment
+        label: "पर्यावरण — HTML"
+        type: code
+        options:
+          format: html
+      - name: grievance
+        label: "तक्रार नोंदणी — HTML"
+        type: code
+        options:
+          format: html
