@@ -1,0 +1,246 @@
+# Pages CMS form configuration for नवीन ग्रामपंचायत
+media:
+  - name: images
+    label: फोटो गॅलरीतील फोटो
+    input: assets/uploads/images
+    output: assets/uploads/images
+    categories: [image]
+    rename: safe
+    maxsize: 10MB
+  - name: videos
+    label: व्हिडिओ फाइल्स
+    input: assets/uploads/videos
+    output: assets/uploads/videos
+    categories: [video]
+    rename: safe
+    maxsize: 50MB
+
+content:
+  - name: site-content
+    label: वेबसाइटवरील मजकूर, सूचना व मीडिया
+    type: file
+    path: data/site-content.json
+    fields:
+      - name: homeTitle
+        label: मुख्यपृष्ठाचे शीर्षक
+        type: string
+        required: true
+      - name: homeDescription
+        label: मुख्यपृष्ठावरील माहिती
+        type: text
+      - name: thoughtOfDay
+        label: आजचा सुविचार
+        type: text
+      - name: villageFacts
+        label: गाव एक दृष्टिक्षेपात — त्वरित माहिती
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: आकडा / मूल्य
+            type: string
+            required: true
+          - name: label
+            label: माहितीचे शीर्षक
+            type: string
+            required: true
+      - name: notices
+        label: ग्रामसभा सूचना व नोटिसा
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: सूचनेचे शीर्षक
+            type: string
+            required: true
+          - name: text
+            label: सूचना / तपशील
+            type: text
+          - name: url
+            label: अधिक माहितीची लिंक (ऐच्छिक)
+            type: string
+      - name: projects
+        label: विकासकामे
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: कामाचे नाव
+            type: string
+            required: true
+          - name: scheme
+            label: योजनेचे नाव
+            type: string
+          - name: status
+            label: कामाची स्थिती
+            type: select
+            options:
+              values: [पूर्ण, प्रगतीपथावर, प्रस्तावित]
+          - name: year
+            label: कामाचे वर्ष (उदा. २०२४-२५)
+            type: string
+      - name: schemes
+        label: शासकीय योजना
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: योजनेचे नाव
+            type: string
+            required: true
+          - name: details
+            label: लाभ व पात्रतेची माहिती
+            type: text
+      - name: infrastructure
+        label: ६. ग्राम पायाभूत सुविधा व महत्त्व
+        type: object
+        fields:
+          - name: overview
+            label: गावाचे महत्त्व व संस्था
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: मुद्दा / शीर्षक
+                type: string
+              - name: text
+                label: माहिती
+                type: text
+          - name: facilities
+            label: सिंचन, शिक्षण व आरोग्य
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: मुद्दा / शीर्षक
+                type: string
+              - name: text
+                label: माहिती
+                type: text
+      - name: finance
+        label: ७. अर्थसंकल्प व आर्थिक पारदर्शकता
+        type: object
+        fields:
+          - name: sources
+            label: उत्पन्नाचे व निधीचे स्रोत
+            type: text
+          - name: allocation
+            label: खर्चाचे विभाजन
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: खर्चाचा विभाग
+                type: string
+              - name: value
+                label: टक्केवारी / रक्कम
+                type: string
+          - name: accountingUrl
+            label: eGramSwaraj लिंक
+            type: string
+      - name: environment
+        label: ९. पर्यावरण, शाश्वत विकास आणि कृषी
+        type: object
+        fields:
+          - name: crops
+            label: पिके, सिंचन व पर्यावरण माहिती
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: मुद्दा / शीर्षक
+                type: string
+              - name: text
+                label: माहिती
+                type: text
+          - name: marketIntro
+            label: बाजारभाव व हवामान माहिती
+            type: text
+      - name: headerLeaders
+        label: वेबसाइट Header वरील नेत्यांचे फोटो
+        type: object
+        list: true
+        fields:
+          - name: key
+            label: फोटो स्लॉट (बदलू नका)
+            type: string
+            required: true
+          - name: role
+            label: पद / ओळख
+            type: string
+            required: true
+          - name: photo
+            label: नेत्याचा फोटो अपलोड / बदल
+            type: image
+            options:
+              media: images
+              extensions: [jpg, jpeg, png, webp]
+              maxsize: 10MB
+      - name: officials
+        label: पदाधिकारी, सदस्य व कर्मचारी — माहिती व फोटो
+        type: object
+        list: true
+        fields:
+          - name: role
+            label: पद / जबाबदारी (उदा. सरपंच, उपसरपंच, ग्रामपंचायत अधिकारी, कर्मचारी)
+            type: string
+            required: true
+          - name: name
+            label: पूर्ण नाव
+            type: string
+            required: true
+          - name: ward
+            label: प्रभाग / विभाग (ऐच्छिक)
+            type: string
+          - name: contact
+            label: संपर्क क्रमांक (ऐच्छिक)
+            type: string
+          - name: photo
+            label: फोटो अपलोड
+            type: image
+            options:
+              media: images
+              extensions: [jpg, jpeg, png, webp]
+              maxsize: 10MB
+      - name: galleryPhotos
+        label: फोटो गॅलरी — फोटो अपलोड करा
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: फोटोचे शीर्षक
+            type: string
+          - name: image
+            label: फोटो फाइल
+            type: image
+            options:
+              media: images
+              extensions: [jpg, jpeg, png, webp, gif]
+              maxsize: 10MB
+      - name: galleryVideos
+        label: व्हिडिओ गॅलरी — फाइल किंवा YouTube लिंक
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: व्हिडिओचे शीर्षक
+            type: string
+            required: true
+          - name: youtubeUrl
+            label: YouTube व्हिडिओ लिंक (ऐच्छिक)
+            type: string
+          - name: videoFile
+            label: व्हिडिओ फाइल अपलोड (ऐच्छिक, 50 MB पर्यंत)
+            type: file
+            options:
+              media: videos
+              categories: [video]
+              extensions: [mp4, webm, ogv]
+              maxsize: 50MB
+          - name: poster
+            label: व्हिडिओचे कव्हर फोटो (ऐच्छिक)
+            type: image
+            options:
+              media: images
+              extensions: [jpg, jpeg, png, webp]
+              maxsize: 10MB
