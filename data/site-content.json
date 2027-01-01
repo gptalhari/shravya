@@ -1,0 +1,138 @@
+{
+  "homeTitle": "ग्रामपंचायत [गावाचे नाव] मध्ये आपले सहर्ष स्वागत आहे!",
+  "homeDescription": "[गावाची ओळख, वैशिष्ट्ये आणि ग्रामपंचायतीची माहिती येथे लिहा.]",
+  "thoughtOfDay": "[आजचा सुविचार येथे लिहा.]",
+  "villageFacts": [
+    {
+      "value": "[माहिती भरा]",
+      "label": "एकूण लोकसंख्या"
+    },
+    {
+      "value": "[माहिती भरा]",
+      "label": "एकूण मतदार संख्या"
+    },
+    {
+      "value": "[माहिती भरा]",
+      "label": "एकूण प्रभाग"
+    },
+    {
+      "value": "[माहिती भरा]",
+      "label": "एकूण क्षेत्रफळ"
+    },
+    {
+      "value": "[माहिती भरा]",
+      "label": "वनक्षेत्र"
+    },
+    {
+      "value": "[माहिती भरा]",
+      "label": "साक्षरता दर"
+    }
+  ],
+  "notices": [],
+  "projects": [],
+  "schemes": [],
+  "galleryPhotos": [],
+  "infrastructure": {
+    "overview": [
+      {
+        "label": "गावाचे महत्त्व",
+        "text": "[माहिती भरा]"
+      },
+      {
+        "label": "सहकारी संस्था",
+        "text": "[माहिती भरा]"
+      }
+    ],
+    "facilities": [
+      {
+        "label": "सिंचन सुविधा",
+        "text": "[माहिती भरा]"
+      },
+      {
+        "label": "शिक्षण व आरोग्य",
+        "text": "[माहिती भरा]"
+      }
+    ]
+  },
+  "finance": {
+    "sources": "[निधीचे स्रोत भरा]",
+    "allocation": [
+      {
+        "label": "[खर्चाचे शीर्षक]",
+        "value": "[रक्कम/टक्केवारी]"
+      }
+    ],
+    "accountingUrl": "https://egramswaraj.gov.in/"
+  },
+  "environment": {
+    "crops": [
+      {
+        "label": "प्रमुख खरीप पिके",
+        "text": "[माहिती भरा]"
+      },
+      {
+        "label": "प्रमुख रब्बी पिके",
+        "text": "[माहिती भरा]"
+      },
+      {
+        "label": "सिंचन व कृषी संस्था",
+        "text": "[माहिती भरा]"
+      },
+      {
+        "label": "पर्यावरण व स्वच्छता",
+        "text": "[माहिती भरा]"
+      }
+    ],
+    "marketIntro": "[बाजारभाव व हवामान माहितीची लिंक/माहिती भरा]"
+  },
+  "officials": [
+    {
+      "role": "सरपंच",
+      "name": "[नाव भरा]",
+      "ward": "",
+      "contact": "",
+      "photo": ""
+    },
+    {
+      "role": "उपसरपंच",
+      "name": "[नाव भरा]",
+      "ward": "",
+      "contact": "",
+      "photo": ""
+    },
+    {
+      "role": "ग्रामपंचायत अधिकारी / ग्रामसेवक",
+      "name": "[नाव भरा]",
+      "ward": "",
+      "contact": "",
+      "photo": ""
+    }
+  ],
+  "headerLeaders": [
+    {
+      "key": "chiefMinister",
+      "role": "मुख्यमंत्री",
+      "photo": "assets/uploads/images/header-chief-minister.jpg"
+    },
+    {
+      "key": "deputyChiefMinister1",
+      "role": "उपमुख्यमंत्री १",
+      "photo": "assets/uploads/images/header-deputy-chief-minister-1.jpg"
+    },
+    {
+      "key": "deputyChiefMinister2",
+      "role": "उपमुख्यमंत्री २",
+      "photo": "assets/uploads/images/header-deputy-chief-minister-2.jpg"
+    },
+    {
+      "key": "ruralDevelopmentMinister",
+      "role": "ग्रामविकास मंत्री",
+      "photo": "assets/uploads/images/header-rural-development-minister.jpg"
+    },
+    {
+      "key": "ministerOfState",
+      "role": "राज्यमंत्री",
+      "photo": "assets/uploads/images/header-minister-of-state.jpg"
+    }
+  ]
+}
