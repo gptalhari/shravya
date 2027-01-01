@@ -28,10 +28,6 @@
       "label": "साक्षरता दर"
     }
   ],
-  "notices": [],
-  "projects": [],
-  "schemes": [],
-  "galleryPhotos": [],
   "infrastructure": {
     "overview": [
       {
@@ -85,29 +81,6 @@
     ],
     "marketIntro": "[बाजारभाव व हवामान माहितीची लिंक/माहिती भरा]"
   },
-  "officials": [
-    {
-      "role": "सरपंच",
-      "name": "[नाव भरा]",
-      "ward": "",
-      "contact": "",
-      "photo": ""
-    },
-    {
-      "role": "उपसरपंच",
-      "name": "[नाव भरा]",
-      "ward": "",
-      "contact": "",
-      "photo": ""
-    },
-    {
-      "role": "ग्रामपंचायत अधिकारी / ग्रामसेवक",
-      "name": "[नाव भरा]",
-      "ward": "",
-      "contact": "",
-      "photo": ""
-    }
-  ],
   "headerLeaders": [
     {
       "key": "chiefMinister",
@@ -133,6 +106,20 @@
       "key": "ministerOfState",
       "role": "राज्यमंत्री",
       "photo": "assets/uploads/images/header-minister-of-state.jpg"
+    }
+  ],
+  "officials": [
+    {
+      "role": "सरपंच",
+      "name": "[नाव भरा]"
+    },
+    {
+      "role": "उपसरपंच",
+      "name": "[नाव भरा]"
+    },
+    {
+      "role": "ग्रामपंचायत अधिकारी ",
+      "name": "[नाव भरा]"
     }
   ]
 }
